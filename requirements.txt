@@ -1,0 +1,5 @@
+numpy==1.26.4
+rawpy==0.24.0
+Pillow==12.2.0
+pyinstaller==6.20.0
+tifffile==2024.9.20

@@ -1,0 +1,17 @@
+RAW Bridge by HippsZ
+
+The MIT license covers the original project code and documentation. It does
+not grant rights to third-party software, camera data, trademarks or logos.
+
+The source tree includes numerical color chart measurements and fitted
+coefficients. It excludes the source photographs and the three binary
+templates used by the Windows release. Templates derived from camera files
+may contain maker-specific metadata, calibration data and device identifiers.
+Review the rights and metadata of these files before redistribution.
+
+NumPy, Pillow, rawpy, LibRaw, tifffile, Python, Tcl/Tk and PyInstaller have
+their own licenses. Check the terms of the versions included in your build
+when distributing binaries.
+
+Fujifilm, Sony, Hasselblad, Phocus and the camera names identify supported
+products. No manufacturer endorsement is implied.
